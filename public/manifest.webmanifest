@@ -1,0 +1,18 @@
+{
+  "name": "ENAS TRADING | ኢናስ ትሬዲንግ",
+  "short_name": "ENAS Trading",
+  "description": "Cross-border sourcing, EV motors, electronics, and B2B trade consulting.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/supply-chain-video.mp4",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
